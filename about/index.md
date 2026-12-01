@@ -48,8 +48,8 @@ Art, music and cultural reading belong to the serious work. An image can make a 
 
 If you’d like to talk about the work, [write to me](mailto:hi@getharsh.in). For a longer conversation in another form, I have spoken on [The Naked Product](https://www.youtube.com/watch?v=83pznk_YJ5U) and [Strategy of Finance](https://www.youtube.com/watch?v=I_sMwRp1Vtw).
 
-You can [request my résumé](mailto:hi@getharsh.in).
+You can [request my résumé](mailto:hi@getharsh.in?subject=R%C3%A9sum%C3%A9%20request).
 
 I share writing on engineering and research through the RawThoughts newsletter.
 
-[Subscribe to my newsletter](https://newsletter.rawthoughts.in/subscribe)
+[Subscribe to my newsletter](https://newsletter.rawthoughts.in/subscribe?utm_source=getharsh.in&utm_medium=referral&utm_campaign=rawthoughts-newsletter&utm_content=newsletter-about)
