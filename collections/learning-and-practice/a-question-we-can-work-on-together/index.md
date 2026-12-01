@@ -12,7 +12,7 @@ In community work, I keep returning to the distance between having an interestin
 
 I volunteer with and help lead [UPAI](https://upailabs.org/), the Uttar Pradesh AI community. Lucknow AI Labs, or LAI, is its founding Lucknow chapter. That association has given this question a practical setting. Helping a community grow and developing my own architectural ideas can happen in the same conversation, but they ask different things of the people listening. Someone may want to learn, offer a few hours, challenge the idea or simply observe. I do not want my enthusiasm for an architecture to decide which of those contributions counts.
 
-[Learning with a real problem](https://getharsh.in/collections/learning-and-practice/a-real-problem-is-a-better-learning-brief/) gave my teaching a useful centre. I want shared research to have something similarly tangible: a question, an experiment or a stubborn result around which different people can contribute. The attraction is not merely distributing my plan among volunteers. It is finding an observation none of us could obtain merely by exchanging explanations.
+[Learning with a real problem](https://getharsh.in/collections/learning-and-practice/a-real-problem-is-a-better-learning-brief/) gave my teaching a useful centre. I want shared research to have something similarly tangible: a question, an experiment or a stubborn result around which different people can contribute. What attracts me is finding an observation none of us could obtain merely by exchanging explanations.
 
 <a id="making-the-question-small-changes-who-can-contribute"></a>
 
@@ -38,7 +38,7 @@ For the imagined comparison, that could mean agreeing on the question format, th
 
 There is a practical limit to how many things a volunteer can carry reliably. Research needs reading, data work, review and communication as well as the visible implementation. Expanding the proposal consumes all of those capacities, often before it consumes additional compute. A plan that leaves every spare evening occupied has made itself fragile. A smaller, repeatable commitment lets others build on a contribution without requiring perpetual enthusiasm from the same person.
 
-This is different from making the work easy. Research will still contain confusion and periods when the result is hard to interpret. The useful arrangement gives that difficulty continuity: someone can explain the current state, another can take a small piece and both can return to the same question. It makes room for an observer to begin contributing without pretending that joining the discussion assigns them responsibility for the whole undertaking.
+The work stays difficult. Research will still contain confusion and periods when the result is hard to interpret. The useful arrangement gives that difficulty continuity: someone can explain the current state, another can take a small piece and both can return to the same question. It makes room for an observer to begin contributing without pretending that joining the discussion assigns them responsibility for the whole undertaking.
 
 <a id="the-artifact-lets-somebody-else-become-a-critic"></a>
 
@@ -46,7 +46,7 @@ This is different from making the work easy. Research will still contain confusi
 
 A result explained only by the person who ran it cannot yet support much shared learning. The next participant needs enough of the configuration, inputs, method and output to understand what happened and try to challenge it. The relevant account is more specific than “the new approach worked.” It identifies what was changed and what was observed under that change.
 
-The [NeurIPS paper checklist](https://neurips.cc/public/guides/PaperChecklist) asks for claims that match the contribution, experimental details and a reasonable way to reproduce or verify the result. Those questions are valuable before a paper exists. For our small group, they reveal whether the record is carrying the experiment or merely reporting enthusiasm about it. They do not require every research problem to use an identical release package.
+The [NeurIPS paper checklist](https://neurips.cc/public/guides/PaperChecklist) asks for claims that match the contribution, experimental details and a reasonable way to reproduce or verify the result. Those questions are valuable before a paper exists. For our small group, they reveal whether the record is carrying the experiment or merely reporting enthusiasm about it. Any research problem can answer them in the form that suits it.
 
 The inputs matter as much as the script. The [Datasheets for Datasets proposal](https://www.microsoft.com/en-us/research/publication/datasheets-for-datasets/) connects a dataset's motivation, composition, collection and intended uses. Even a small sample benefits from knowing why these examples were selected and what they omit. Otherwise a later contributor can reuse a convenient file while quietly changing the meaning of the comparison.
 

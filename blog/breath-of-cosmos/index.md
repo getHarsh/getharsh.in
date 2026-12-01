@@ -58,7 +58,7 @@ $$
 
 Now ask the deliberately awkward question: how many zeroes are there in an infinity?
 
-Your intuition probably says infinitely many. Trust your intuition, then look at what we have actually put into the fraction. The human breath was never zero. We chose seven seconds. It only began to *look* like zero when placed beside an ever-larger duration. And infinity is not a very large real number waiting to be divided; it names the absence of a bound.
+In mathematical limits this is one of the indeterminate forms, yet your intuition probably says infinitely many. Trust your intuition. Here's why\! The human breath was never zero. We chose seven seconds. It only began to *look* like zero when placed beside an ever-larger duration. And infinity is not a very large real number waiting to be divided; it names the absence of a bound.
 
 Write $B$ for the duration being compared, measured in seconds. The number of seven-second intervals is $B/7$. As the duration grows without bound,
 
@@ -80,7 +80,7 @@ It is no longer an indeterminate form. The denominator is finite and nonzero; th
 
 With breath and time as proxies for consciousness in this thought experiment, I picture consciousness expanding towards infinity as the imagined breath extends towards the cosmic scale. Looking back towards the human scale, our individual awareness becomes a near-zero part of that expanse. The ratio gives me the scale; what follows is the possibility I see in it.
 
-Within that picture, cosmic consciousness can be a superset of individual experiences: all forms of life, all the different encounters through which existence becomes known. Our awareness is a drop in that ocean, but a drop belongs to the ocean. Being small in the comparison has not placed it outside the whole.
+Within that picture, cosmic consciousness can be a superset of individual experiences: all forms of life, all the different encounters through which existence becomes known. Our awareness is a drop in that ocean, infinitesimally small and still part of it. In the infinity of that consciousness, every zero of individual experience is contained.
 
 You know the monkey typing on a keyboard for long enough to produce *Hamlet*? That is the image I reach for: an immense space of possibilities in which something as particular as a play can occur.<sup><a id="fnref-note-68616d6c6574"></a>[3](#fn-note-68616d6c6574)</sup> A cosmic or collective consciousness could contain the individual forms through which we encounter it. The superset, or universal set, if you will.
 
@@ -94,7 +94,7 @@ My early generative-art explorations for [Sleepwalker](https://sleepwalker.in/) 
 
 The attraction of this idea is not only the size of the number. It is the possibility of meeting something immense through an act so ordinary that I usually do not notice it. The traditions of breath and meditation invite that encounter from experience; the mathematical construction gives one relation within it a form we can examine.
 
-I see in it a connection between individual awareness and an unbounded possibility of consciousness. A small experience can remain intimate while belonging to something beyond the frame in which I first understood it. The cosmic scale does not make the breath disappear. It changes what I can imagine the breath participating in.
+I see in it a connection between individual awareness and an unbounded possibility of consciousness. A small experience can remain intimate while belonging to something beyond the frame in which I first understood it. In every breath lies the potential to touch the infinite, to understand our place in the continuum of cosmic consciousness.
 
 So, take a deep breath and remember: it begins with a breath.
 

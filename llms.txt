@@ -8,20 +8,20 @@
 
 - [Harsh Joshi](https://getharsh.in/index.md) ([HTML](https://getharsh.in/))
 
-- [The projects I pursue](https://getharsh.in/projects/index.md): Different homes for my applied, formal, economic and creative work. ([HTML](https://getharsh.in/projects/))
+- [The projects I pursue](https://getharsh.in/projects/index.md): Different homes for Harsh Joshi's applied, formal, economic and creative work. ([HTML](https://getharsh.in/projects/))
 
 - [Thoughts](https://getharsh.in/collections/index.md): Questions that develop across product work, learning and creative practice. ([HTML](https://getharsh.in/collections/))
 
 - [Blog](https://getharsh.in/blog/index.md): Essays that stand on their own, from leadership and product work to comedy, forgiveness and the scale of a breath. ([HTML](https://getharsh.in/blog/))
 
-- [About Harsh Joshi](https://getharsh.in/about/index.md): From building controls and small-business software to GPU cloud, and the people and questions that shaped the work. ([HTML](https://getharsh.in/about/))
+- [About Harsh Joshi](https://getharsh.in/about/index.md): From building controls and small-business software to applied AI and GPU cloud, and the people and questions that shaped the work. ([HTML](https://getharsh.in/about/))
 
 
 ## Collections
 
 - [Building products and teams](https://getharsh.in/collections/building-products-and-teams/index.md): Product judgment, technical research, shared responsibility and the systems that let useful work continue. ([HTML](https://getharsh.in/collections/building-products-and-teams/))
 
-- [Energy efficiency](https://getharsh.in/collections/energy-efficiency/index.md): What building energy products at Smart Joules taught me: savings that keep the service, controls that reach the plant and advice an operator can use. ([HTML](https://getharsh.in/collections/energy-efficiency/))
+- [Energy efficiency](https://getharsh.in/collections/energy-efficiency/index.md): Lessons from building energy products at Smart Joules: savings that keep the service, controls that reach the plant and advice an operator can use. ([HTML](https://getharsh.in/collections/energy-efficiency/))
 
 - [Learning and practice](https://getharsh.in/collections/learning-and-practice/index.md): How curiosity, study, mentoring and feedback change what a person can do. ([HTML](https://getharsh.in/collections/learning-and-practice/))
 
@@ -30,7 +30,7 @@
 
 ## Reading journeys
 
-- [A career through problems](https://getharsh.in/collections/building-products-and-teams/a-career-through-problems/index.md): The movement through field engineering, customer-led products, AI applications and research-informed system building. ([HTML](https://getharsh.in/collections/building-products-and-teams/a-career-through-problems/))
+- [A career through problems](https://getharsh.in/collections/building-products-and-teams/a-career-through-problems/index.md): The movement through field engineering, customer-led products, AI applications and research-informed system building, and the applied AI practice it led to. ([HTML](https://getharsh.in/collections/building-products-and-teams/a-career-through-problems/))
 
 - [When research changes the product](https://getharsh.in/collections/building-products-and-teams/research-that-changes-the-product/index.md): From a technical promise to a useful measure and the developer's complete operation. ([HTML](https://getharsh.in/collections/building-products-and-teams/research-that-changes-the-product/))
 

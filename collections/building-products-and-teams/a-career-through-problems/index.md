@@ -4,11 +4,11 @@ Title: A career through problems
 
 My career looks straighter in a list of roles than it felt while living it. Engineering, product management, ventures and consulting overlapped. I followed people and problems, sometimes into an arrangement that worked, sometimes into an ambition I had not understood well enough. The connections became clearer through the work, rather than through a plan I had at the beginning.
 
-At first, making a measurement available opened the next problem: somebody had to understand it and act. Building the product meant bringing other people into that work. Later, customer evidence could ask for less of the system, while emergency-response work exposed how much a detector left to the people around it. Language-model applications made the gap between an impressive component and a useful result harder to see, and more important to follow.
+At first, making a measurement available opened the next problem: somebody had to understand it and act. Building the product meant bringing other people into that work. Later, customers showed me they could need less of the system, and emergency-response work exposed how much a detector left to the people around it. Language-model applications made the gap between an impressive component and a useful result harder to see, and more important to follow. That gap is where the work I call applied AI happens.
 
-Later responsibilities brought technical inquiry closer to product judgment and communication. Understanding what a system could offer required following its constraints; helping someone else use that understanding required another kind of construction. Hands-on engineering stayed with me while teaching, ventures and research changed what I brought back to it.
+Later responsibilities brought technical research closer to product judgment and communication. To understand what a system could offer, I had to follow its constraints. Helping someone else use that understanding meant building something different again. Hands-on engineering stayed with me while teaching, ventures and research changed what I brought back to it.
 
-The [reflection that began this account](https://getharsh.in/blog/the-first-decade/) looks at the life around those roles: the people I learned from, the experiments beyond work and the forces acting on both at once.
+The [reflection that began this story](https://getharsh.in/blog/the-first-decade/) looks at the life around those roles: the people I learned from, the experiments beyond work and the forces acting on both at once.
 
 
 Reading path: [Building products and teams](https://getharsh.in/collections/building-products-and-teams/) > [A career through problems](https://getharsh.in/collections/building-products-and-teams/a-career-through-problems/)

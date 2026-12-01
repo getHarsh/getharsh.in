@@ -20,7 +20,7 @@ At Specmatic, I explored how AI could help teams keep an API specification and i
 
 My product work moved towards the pull request as that meeting place: a proposed code change, its corresponding specification and the checks that made their relationship examinable. That was a narrower entry than asking an agent to absorb every conversation around a project. It gave the ambition a recognisable place in a developer's day. AI could help developers keep that agreement as the code changed.
 
-I also built a reflection agent for code and structured OpenAPI and gRPC specifications. That implementation and the broader workflow proposals are different parts of the account: building the agent did not by itself establish that every proposed collaboration path had been delivered.
+I also built a reflection agent for code and structured OpenAPI and gRPC specifications. The broader collaboration workflow around it was a set of proposals, and building the agent did not by itself establish that every proposed path had been delivered.
 
 <a id="the-document-had-another-job"></a>
 
@@ -28,7 +28,7 @@ I also built a reflection agent for code and structured OpenAPI and gRPC specifi
 
 At Accacia, a bill of quantities sat between a building project and decisions about materials, carbon and procurement. Extracting the rows did not settle what they meant. A quantity needed a unit; a description needed enough context to identify the material; a proposed transformation needed someone able to recognise a wrong interpretation. [The line item](https://getharsh.in/collections/building-products-and-teams/from-document-to-domain/) was a domain object before it was a convenient piece of model input.
 
-Leading engineering brought that problem together with the less glamorous work that lets a team change a system safely: explicit frontend/backend contracts, technical-debt decisions, tests and release responsibility. I also worked directly on role-based access control and audit logging. The hands-on work mattered to me. It kept the distance between a proposed engineering practice and the implementation carrying it short enough to examine.
+Leading engineering brought that problem together with the less glamorous work that lets a team change a system safely: explicit frontend/backend contracts, technical-debt decisions, tests and release responsibility. I also worked directly on role-based access control and audit logging. The hands-on work mattered to me. It kept me close enough to the code to see whether a proposed engineering practice held up in the implementation.
 
 The bill-of-quantities work covered more than 8,000 lines, with reported conversion accuracy above 90%. Alongside it, testing time fell by 70%, test coverage reached 60%, sprint velocity rose by 35%, and the beta arrived two quarters early. I built an LLM streamer library and led the engineering organisation through SOC 2 Type I and ISO/IEC 27001, issued in January 2025.
 
@@ -46,9 +46,7 @@ The service also needed to keep a promise to the person using it. I delivered Gu
 
 I rebuilt the website twice, reaching about 0.05-second largest contentful paint, the time until the largest visible image or text block appears. I also built analytics connecting campaigns to GPU-hour use and an asynchronous product-management agent. That connected the work of bringing someone to the service with what they actually came there to do.
 
-I led the research-led content programme, with fifteen article briefs and eight substantive drafts, and wrote the *Economics of AI* whitepaper.
-
-In that programme, the same difficult subject had to become intelligible to a reader, useful to a product conversation and workable for another contributor. A faster isolated operation might still leave the developer's job unfinished. An accurate explanation might still leave a reader unable to choose. The explanation had to connect the mechanism to the decision facing its reader.
+I led the research-led content programme, with fifteen article briefs and eight substantive drafts, and wrote the *Economics of AI* whitepaper. In that programme, the same difficult subject had to become intelligible to a reader, useful to a product conversation and workable for another contributor. A faster isolated operation might still leave the developer's job unfinished. An accurate explanation might still leave a reader unable to choose. The explanation had to connect the mechanism to the decision facing its reader.
 
 <a id="learning-enough-to-change-the-decision"></a>
 
@@ -56,7 +54,7 @@ In that programme, the same difficult subject had to become intelligible to a re
 
 Technical fluency matters to me because it changes what I can ask. A diagram can make two providers look interchangeable until the workload needs something only one can express. A document-processing pipeline can return neat fields while leaving the [meaning of the material](https://getharsh.in/collections/building-products-and-teams/from-document-to-domain/) unresolved. A simpler developer interface can still ask the user to reconstruct the difficult part of the workflow themselves.
 
-I want to get far enough into the mechanism to recognise those differences. The aim is not to become the specialist in every part of a system. It is to understand the point at which a technical assumption changes the product, and to ask for the comparison that would make the decision clearer. [Research becomes product work](https://getharsh.in/collections/building-products-and-teams/research-that-changes-the-product/the-promise-inside-the-interface/) when it can change the boundary, the sequence or the promise, rather than simply decorate the proposal with more background.
+I want to get far enough into the mechanism to recognise those differences. The aim is to understand the point at which a technical assumption changes the product, and to ask for the comparison that would make the decision clearer. I do not need to be the specialist in every part of a system for that. [Research becomes product work](https://getharsh.in/collections/building-products-and-teams/research-that-changes-the-product/the-promise-inside-the-interface/) when it can change the boundary, the sequence or the promise, rather than simply decorate the proposal with more background.
 
 Compute made that relationship especially interesting to me. A nominally faster device can leave a job waiting for memory, communication or available capacity. A system can process more work while offering a worse service to the person waiting. Following those differences took my own inquiry from hardware towards [the economic arrangement around it](https://getharsh.in/blog/from-compute-to-an-economic-question/). The larger question did not arrive separately from the engineering one; it appeared as I followed what the engineering could make possible.
 
@@ -68,7 +66,9 @@ The [content programme](https://getharsh.in/blog/research-becomes-a-reading-path
 
 My present consulting practice is through [RawThoughts](https://rawthoughts.in/) (on RawThoughts). I stay interested in the whole path: the decision, the software, the people using it and the point at which the result can be examined. A model can be useful within that path without being the right method for every step. A deterministic calculation, a recoverable operation and a person's judgment may need to meet rather than be replaced by one fluent answer.
 
-Alongside that work, I am [building an environment](https://getharsh.in/collections/building-products-and-teams/building-a-place-to-think/) in which context, responsibilities and capabilities can remain available across sessions. [Pale](https://rawthoughts.in/pale/) (on RawThoughts) gives my goals a path across applications; [Scope](https://rawthoughts.in/scope/) (on RawThoughts) brings an agent the context it needs from what Pale and Weave hold; [Weave](https://rawthoughts.in/weave/) (on RawThoughts) connects relationships with accountable work; [Gazette](https://rawthoughts.in/gazette/) (on RawThoughts) makes connected knowledge available to readers. Its purpose is to let work continue across those settings with less reconstruction, while leaving me attention for the decisions and inquiries I came to them for.
+I am [building a place where I can pick up that work again](https://getharsh.in/collections/building-products-and-teams/building-a-place-to-think/). When I return to a decision, I want to see what we agreed, what has changed since, and who needs to make the next call. I want to be able to reach what I need to do the next piece of work, too. A handover that works for somebody else should work when the person coming back is me.
+
+[Pale](https://rawthoughts.in/pale/) (on RawThoughts) is how I want to carry a goal across applications. [Scope](https://rawthoughts.in/scope/) (on RawThoughts) would bring an agent the context it needs from Pale and Weave, and [Weave](https://rawthoughts.in/weave/) (on RawThoughts) would keep the people, decisions and responsibilities connected. I use [Gazette](https://rawthoughts.in/gazette/) (on RawThoughts) to make the knowledge I publish readable across these sites. I want to spend less of each return reconstructing the work and more of it thinking about what to do next.
 
 I want my practical work to keep meeting the questions that led me to it. Sometimes that means improving an implementation. Sometimes it means narrowing the problem or changing the representation. The inquiry continues because another setting can reveal a consequence I had not yet understood, not because every previous setting was secretly preparing me for the present one.
 

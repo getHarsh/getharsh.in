@@ -36,7 +36,7 @@ But there is a ray of hope too. The war on ego and ignorance is on all fronts; t
 
 We have been so busy looking for monsters and heroes in our electronics-powered algebraic intelligence (God damn Electricity as a Service) that we forget how we create both every day. It is a privilege to remain insulated from what people do to other people and their data, then find worse monsters and better heroes in a world made from pixels. We pay for that world every month. The same day, the same time. Exercising our privilege when it matters is a choice too.
 
-The privilege is not itself the whole moral question. What do I do with it? When does it let me avoid something I should face, and when does it give me enough room to continue?
+Not to say that it is bad to have the privilege. What matters is what I make of it. When does it let me avoid something I should face, and when does it give me enough room to continue?
 
 Isn’t that what war comes down to: the ruthless calculus of survival and submission? We work to feed ourselves and our families, to have an occasional drink and a little room for pleasure. Then comes the old question: who saves the hero?
 
@@ -46,9 +46,9 @@ Isn’t that what war comes down to: the ruthless calculus of survival and submi
 
 Perhaps this is where the memes help. *Zombieland* gives me rule 32: [“Enjoy the little things.”](https://www.youtube.com/watch?v=9IsYf-XhO-k) I keep returning to it.
 
-Dumb comedy is not necessarily easy. Sometimes it performs the hardest job: giving a person a small reprieve without demanding that they solve existence first. A joke lets me live and fight another day for whatever the larger work was about. It need not pretend that the work has gone away.
+That is why we love and hate dumb comedy. Not because it is too easy, but because it is the hardest of them all: giving a person a small reprieve without demanding that they solve existence first. A joke lets me live and fight another day for whatever the larger work was about.
 
-History, I kept thinking, is written by the victors. What we do tomorrow will be part of it the day after. A little reprieve lets us return to that struggle instead of being swallowed by it. You can be a monster or a hero, both or neither. Just don’t be an asshole to the ones who choose differently, and we can sit back to watch this little documentary play out a decade from now.
+History, I keep thinking, is written by the victors. What we do tomorrow will be part of it the day after. A little reprieve lets us return to that struggle instead of being swallowed by it. You can be a monster or a hero, both or neither. Just don’t be an asshole to the ones who choose differently, and we can sit back to watch this little documentary play out a decade from now.
 
 Some rules are made of glass, not rubber. Be careful when you break them. A reminder to enjoy a small thing is one I would rather keep.
 
@@ -56,10 +56,10 @@ Some rules are made of glass, not rubber. Be careful when you break them. A remi
 
 ## What would Phil Dunphy do?
 
-For me, entertainment is supposed to entertain. Sometimes I want it to take me away from the reality I took a break from, rather than return that reality in a more elaborate costume. The heist of a heist of a heist can wait.
+For me, entertainment is supposed to entertain. Not remind me of the reality I took a break from, in a more elaborate costume. The heist of a heist of a heist can wait.
 
 When I feel the familiar anxiety gathering, I take a breath and ask myself what Phil Dunphy would do. I learn from the master, then return to the what and the how.
 
 Pro tip from the holiday version of me: leave the whys to the holidays. And remember, nothing good ever happens after 2 a.m. If you have a PhD in sitcoms, be kind and pass the references along.
 
-I had finally got my hands on Jean Baudrillard's *Simulacra and Simulation*. I planned to go through it over the holidays, hoping to clear some of the haze. Also, what’s your take on *Rick and Morty* and existentialism?
+I have finally got my hands on Jean Baudrillard's *Simulacra and Simulation* and plan to go through it over the holidays, hoping to clear some of the haze. Also, what’s your take on *Rick and Morty* and existentialism?

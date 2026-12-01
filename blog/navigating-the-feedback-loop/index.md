@@ -32,7 +32,7 @@ We keep hearing that data is the new oil. Perhaps the metadata is where some of 
 
 Data arrives with circumstances: where it came from, what it describes and what someone intended to do with it. Those circumstances can be lost when everything becomes another training example. My interest in metadata is the possibility of carrying more of that setting into learning, so that the model has a finer account of the task rather than merely more material to process.
 
-That is the sense in which I am exploring meta-awareness. The information about the information becomes part of the question. Whether it helps has to be shown on the task.
+That is the sense in which I am exploring meta-awareness. The information about the information becomes part of the question, and the task is where I find out whether it helps.
 
 <a id="intelligence-that-can-travel"></a>
 

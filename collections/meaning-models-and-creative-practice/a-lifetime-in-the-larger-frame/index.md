@@ -26,17 +26,15 @@ Even a very ordinary wait makes the difference felt. Waiting for an important re
 
 ## Recognition inside an impossible world
 
-In the Markandeya account, the change of scale does not dissolve the familiar. In the Bhaktivedanta rendering of the *Bhāgavata Purāṇa*, the witness enters the child's body and finds a world within it; [12.9.30](https://vedabase.io/en/library/sb/12/9/30/) brings recognition as close as his own hermitage. The world becomes impossible around a place he knows. Its immensity reaches him through recognition.
+In the *Bhāgavata Purāṇa*, [Markandeya recognises his own hermitage](https://sleepwalker.in/collections/vedic-world-inquiry/through-markandeyas-encounters/markandeya-and-the-size-of-a-world/) (on Sleepwalker) in a world he has found inside a child ([12.9.30](https://vedabase.io/en/library/sb/12/9/30/), Bhaktivedanta rendering). Knowing the place makes the encounter stranger. It is part of his ordinary life, still there in a world that should have no room for it.
 
-Vastness can be represented by making a figure smaller and smaller until the figure hardly matters. Keeping enough of the figure's world offers another possibility: the change of frame becomes an encounter. A place, a remembered route or an ordinary object can carry a relation that sheer magnitude cannot. That is the attraction of [the familiar surviving within Markandeya's immense frame](https://sleepwalker.in/collections/vedic-world-inquiry/through-markandeyas-encounters/markandeya-and-the-size-of-a-world/) (on Sleepwalker). It lets recognition deepen the bewilderment instead of ending it.
-
-For a drawing or an imagined scene, this suggests a question: which familiar detail should survive as the frame expands? A place the witness knows could hold more of the encounter than another dramatic display of magnitude. The intimate remains intimate after the frame expands, and its persistence changes how the expanded world feels.
+If I draw that scene, a smaller figure makes the world look bigger. Keep a place or an object that the witness, Markandeya, already knows, and the reader can feel that scale through recognition. Which familiar detail should survive as the frame expands?
 
 <a id="the-observer-brings-a-small-world"></a>
 
 ## The observer brings a small world
 
-An observer never arrives empty. Even an instrument records particular quantities at a particular resolution; a person also brings memory, expectation and attachment. I can ask precisely how a record retained a distinction in [the research on recoverable observations](https://causality.in/blog/the-record-and-the-arrow/) (on Causality). Here I am asking what it means to carry a small world into a larger encounter. The fact that a description can omit that world does not make it disappear from the person undergoing the experience.
+An observer never arrives empty. Even an instrument records particular quantities at a particular resolution; a person also brings memory, expectation and attachment. In [the research on recoverable observations](https://causality.in/blog/the-record-and-the-arrow/) (on Causality), I can ask precisely which differences a record kept and which it lost. Here I am asking what it means to carry a small world into a larger encounter. The fact that a description can omit that world does not make it disappear from the person undergoing the experience.
 
 A cosmic perspective can be generous when it loosens an immediate problem's claim to be everything. It can also become a convenient way of dismissing the problem. A deadline is small against a century. Someone waiting on its result may still have a good reason to care. A disagreement can become less absolute when placed in a longer life without making every participant's cost imaginary. I want the wider frame to change my judgment, not excuse me from looking at what remains close.
 

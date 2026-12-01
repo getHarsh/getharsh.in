@@ -8,9 +8,9 @@ Author: Harsh Joshi
 
 # The work that can travel
 
-At Sachait Technologies Pvt. Ltd., I worked on reducing false alarms and turning detection into an emergency-response service. A model could flag an event, but somebody still had to inspect the evidence, decide what to do and hand the situation to another person. If the next handler could not see what had already been checked, the service could lose the benefit of the first person's work. The product had to carry the situation between people, not just send another notification.
+At Sachait Technologies Pvt. Ltd., I worked on reducing false alarms and turning detection into an [emergency-response service](https://getharsh.in/collections/building-products-and-teams/a-career-through-problems/the-customer-changes-the-system/). A model could flag an event, but somebody still had to inspect the evidence, decide what to do and hand the situation to another person. If the next handler could not see what had already been checked, the service could lose the benefit of the first person's work. The product had to carry the situation between people, not just send another notification.
 
-I exited successfully through patent acquisition, with safe returns for investors and co-founders, and the work continued as [YOJN Care](https://daostudio.in/yojn-care/) (on DAO Studio) at DAO Studio. The acquired IP concerned a patent application, not a granted patent. The [emergency-response problem](https://getharsh.in/collections/building-products-and-teams/a-career-through-problems/the-customer-changes-the-system/) continued beyond the venture in which I had worked on it.
+The work continued as [YOJN Care](https://daostudio.in/yojn-care/) (on DAO Studio) at DAO Studio.
 
 What travelled was more specific than an ambition to make people safer. Care's design connects detection to evidence, human review and response coordination. An operator who cannot obtain the evidence has a different problem from one who has inspected it and dismissed the alert. Someone taking over needs that distinction, along with what has already been attempted and what still needs attention. Carrying the mechanism forward means preserving those differences, which are easy to lose in a demonstration that ends when the notification arrives.
 
@@ -28,7 +28,7 @@ YojnAI's improvement design followed the application and its version down to a t
 
 But reusing the tracing mechanism and reusing what it traced are different acts. Another application may need the same way to locate an extraction without having any use for the first customer's financial document, much less permission to take it. In YojnAI's arrangements, diagnostic and platform-improvement use of customer data required consent. Supplying the platform did not make the partners' products and records ours.
 
-This is a different form of continuity from Sachait's technology becoming part of Care. A platform can remain with its maker while helping someone else's product develop. The reporting-period correction belongs to the task that needed it; the next application can still benefit from a mechanism that makes its own mistakes easier to find.
+A platform can remain with its maker while helping someone else's product develop. The reporting-period correction belongs to the task that needed it; the next application can still benefit from a mechanism that makes its own mistakes easier to find.
 
 
 Reading path: [Building products and teams](https://getharsh.in/collections/building-products-and-teams/) > [The work that can travel](https://getharsh.in/collections/building-products-and-teams/the-work-that-can-travel/)

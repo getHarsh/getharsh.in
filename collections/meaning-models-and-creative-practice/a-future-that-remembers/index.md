@@ -18,7 +18,7 @@ What draws me to it is the possibility of technological change without cultural 
 
 A perfectly seamless device invites me to treat it as a finished surface. A housing, a switch, an instrument panel or a visible connection gives it a body. Someone may have opened it, changed a part, understood its behaviour well enough to keep it running. Those possibilities alter the world implied by the image. The object belongs to a history of use rather than merely a catalogue of the latest technology.
 
-That is part of my attraction to analog technological futures. Rounded screens, deep bezels, lamps and physical controls are forms I can imagine being inhabited, maintained and passed on. Their significance is not that old hardware was universally better. It is that technology occupies a place in human life. When everything becomes a frictionless pane, I can lose the sense of how a person relates to what sustains them.
+That is part of my attraction to analog technological futures. Rounded screens, deep bezels, lamps and physical controls are forms I can imagine being inhabited, maintained and passed on. They matter to me whether or not the old hardware was universally better, because in them technology occupies a place in human life. When everything becomes a frictionless pane, I can lose the sense of how a person relates to what sustains them.
 
 The same thought changes how I imagine a sacred or civic building. A temple containing an advanced instrument need not be a temple with a futuristic accessory pasted onto it. What if its material, spatial customs, maintenance and observation had developed together? A shrine and a terminal room could come from the same technological tradition. I want to discover how that continuity would feel in a world, rather than make a historical claim by drawing the two beside each other.
 
@@ -26,7 +26,7 @@ The same thought changes how I imagine a sacred or civic building. A temple cont
 
 ## Recognition, followed by surprise
 
-There is a particular encounter I keep trying to design: an object first appears familiar, then turns out to be doing something I did not expect. At rest, it has the discipline of an artifact. In use, a held state, a movement or a change of light reveals that it is alive as a system. Recognition gives the surprise somewhere to land. Without it, the experience can become another sequence of impressive effects with nothing to hold onto.
+There is a particular encounter I keep trying to design: an object first appears familiar, then turns out to be doing something I did not expect. At rest, it has the discipline of an artifact. In use, a state it holds, a movement or a change of light reveals that it is alive as a system. Recognition gives the surprise somewhere to land. Without it, the experience can become another sequence of impressive effects with nothing to hold onto.
 
 That ambition was behind my earlier studies of programmable geometry, interfaces and expressive physical objects. I wanted an identity that could move between a screen, a light and a piece of sound without becoming a logo repeatedly applied to different surfaces. The more difficult question was when that range should appear. If everything moves, movement stops telling me anything. If the system is so restrained that it never reveals its character, the restraint has become a loss of possibility.
 
@@ -36,7 +36,7 @@ The dragon drainpipe is a useful image for what I mean. It carries water away an
 
 ## A quiet frame for a vivid world
 
-The frame around an experience can demand attention that the experience needed for itself. A reader may arrive to follow an argument and spend their first moments learning a new navigation ritual. An image may be crowded by surrounding effects, each announcing that the interface is special. I want the machinery to spend that attention carefully. A clear, addressable interaction can remain quiet until it is called, then respond directly.
+The frame around an experience can demand attention that the experience needed for itself. A reader may arrive to follow an argument and spend their first moments learning a new navigation ritual. An image may be crowded by surrounding effects, each announcing that the interface is special. I want the machinery to spend that attention carefully. A clear interaction, one I can address directly, can remain quiet until it is called, then respond directly.
 
 The terminal interests me in this sense: naming, querying, changing a state and seeing a response. I do not need a screen full of fake prompts to preserve that manner. In a publication, the reading surface can carry stable habits while the world around the work changes through material, geometry, type and light. The reader should not have to relearn how to move every time the atmosphere becomes different.
 

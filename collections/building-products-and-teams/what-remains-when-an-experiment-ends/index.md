@@ -10,7 +10,7 @@ Author: Harsh Joshi
 
 After [Smart Joules](https://smartjoules.co.in/), the path became less clear. There were jobs, partnerships, consulting conversations and attempts to build something of my own. Sachait Technologies Pvt. Ltd., a set of 2022 proposals for linked programmes and [DAO Studio](https://daostudio.in/about/) (on DAO Studio) belonged to that period, alongside explorations that now look much less mature than they felt at the time. I was searching for a way of working as well as a problem to solve.
 
-Genuine problems were solved within arrangements that did not all become sustainable. That makes the period harder to describe than a sequence of either successes or detours. The outcome of the venture and the value of the work inside it can differ, leaving a difficult question about what remains when the larger system does not work out.
+We solved genuine problems inside arrangements that did not all become sustainable. That makes the period harder to describe than a run of successes or a run of detours. How a venture turned out and what the work inside it was worth can be two different things, and that leaves a hard question: what remains when the larger system does not work out?
 
 <a id="a-problem-can-outlive-the-vehicle"></a>
 

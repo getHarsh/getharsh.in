@@ -10,7 +10,7 @@ Author: Harsh Joshi
 
 The same deviation appears every morning. We can plot it, perhaps even predict it. Tomorrow, the operator will still have to work out what it means. Have we made the plant easier to run, or merely become very good at announcing its familiar difficulty?
 
-At [Smart Joules](https://smartjoules.co.in/), the JouleMind and Nudges direction asked how infrastructure, process and user context could support better energy operations. The ambition went beyond another graph: measurements, command history, maintenance and schedules could help determine which suggestion mattered, and to whom. I am interested in that design problem because more information is only helpful when it changes the work of understanding or acting.
+At [Smart Joules](https://smartjoules.co.in/), the proposals for JouleMind and Nudges asked how infrastructure, process and user context could support better energy operations. The ambition went beyond another graph: measurements, command history, maintenance and schedules could help determine which suggestion mattered, and to whom. I am interested in that design problem because more information is only helpful when it changes the work of understanding or acting.
 
 <a id="four-explanations-for-the-same-morning"></a>
 
@@ -20,7 +20,7 @@ Consider a constructed example. A cooling system uses more energy than expected 
 
 The repeated deviation selects a question; it does not choose between those explanations. A predictor that reproduces the pattern accurately has learned when it appears, not necessarily why. Recommending the same intervention for all four cases would turn a useful detection into an unhelpful certainty.
 
-The next step becomes narrower when the explanation connects measurement quality to the operating period, service requirement and intended reference. Maintenance and command history can help distinguish the remaining possibilities, revealing which further observation would resolve a particular uncertainty. “Check whether this schedule still matches today's use” can be a better suggestion than “reduce energy” because it points to something a person can establish, rather than announcing a conclusion the pattern has not supplied.
+The next step narrows once we know whether the measurement can be trusted and set it beside the operating hours, the service the building needed and the reference we meant to compare against. Maintenance and command history can help distinguish the remaining possibilities, revealing which further observation would resolve a particular uncertainty. “Check whether this schedule still matches today's use” can be a better suggestion than “reduce energy” because it points to something a person can establish, rather than announcing a conclusion the pattern has not supplied.
 
 The [US Department of Energy's measurement and verification guidance](https://www.energy.gov/cmei/femp/measurement-and-verification-activities-required-energy-savings-performance-contract) similarly treats equipment conditions, operating hours and varying loads as part of establishing a meaningful baseline. In this example, those conditions matter before the deviation becomes a diagnosis, not just afterwards when a saving is calculated.
 
@@ -32,7 +32,7 @@ The person receiving the suggestion may know why the schedule changed but have n
 
 This changes the shape of the suggestion. It can present the observed interval, the expected comparison and the reason a schedule check is relevant. The recipient can confirm a changed operating requirement, report missing information or pass the question to someone who can decide. A closed alert then has a meaning: was the difference explained, the measurement repaired, an intervention tried or only the notification dismissed?
 
-The distinction also applies to priority. An unusual pattern may be less important than a smaller recurring loss, while a condition affecting service may deserve attention for reasons an energy score misses. NIST's [fault detection and diagnostics research](https://www.nist.gov/programs-projects/embedded-intelligence-buildings-program) includes interactive diagnosis and prioritisation by energy impact and occupant comfort. That is a useful external example of why detecting a fault and deciding what deserves attention require different information.
+The distinction also applies to priority. An unusual pattern may be less important than a smaller recurring loss, while a condition affecting service may deserve attention for reasons an energy score misses. NIST's [fault detection and diagnostics research](https://www.nist.gov/programs-projects/embedded-intelligence-buildings-program) includes interactive diagnosis and prioritisation by energy impact and occupant comfort. Detecting a fault and deciding what deserves attention require different information.
 
 <a id="tomorrow-s-alert-should-remember-today-s-answer"></a>
 

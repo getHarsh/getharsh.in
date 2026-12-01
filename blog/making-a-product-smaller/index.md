@@ -26,7 +26,7 @@ I brought five years of support data together with product analytics, surveys an
 
 ## Enough for this customer
 
-The suite served a broader range of businesses than the SMB experience needed to expose. A capability useful elsewhere could impose configuration and navigation here without enough benefit. The segment's work gave us a way to decide which complexity was necessary, rather than treating the suite's full breadth as the natural starting point for every customer.
+The suite served a broader range of businesses than the SMB experience needed to expose. A capability useful elsewhere could impose configuration and navigation here without enough benefit. The segment's work gave us a way to decide which complexity was necessary.
 
 The evidence changed our roadmap in that direction: retain the requirements that mattered and reduce the surrounding burden. Buddy, the AI-first design system behind the revamped SMB experience, brought assistance and analytics into that narrower arrangement. The product reached customers, with self-onboarding and simpler taxation work among the changes I drove. The point of the revision was a more usable operation for this segment, rather than a smaller display of the same decisions.
 
@@ -48,7 +48,7 @@ Payment onboarding makes the distinction concrete. The software can be ready whi
 
 ## Learning the system just to file the tax
 
-Country-, case- and tax-code-specific work can ask a business operator to become an interpreter of the system's internal requirements. Streamlining that work meant reducing unnecessary translation between the customer's task and the product, so they could spend less time on manual filing and compliance inside it. Removing fields helped only if the remaining experience made the important decisions intelligible. A default that changes an obligation or payment still needs to be understood; an exception still needs a navigable path. Fewer screens can follow from that understanding, but they cannot supply it.
+Tax work that changes by country, case and tax code can make the person running a business learn the system's internal requirements just to file. Streamlining that work meant reducing unnecessary translation between the customer's task and the product, so they could spend less time on manual filing and compliance inside it. Removing fields helped only if the remaining experience made the important decisions intelligible. A default that changes an obligation or payment still needs to be understood; an exception still needs a navigable path. Fewer screens can follow from that understanding, but they cannot supply it.
 
 <a id="after-the-ticket-closes"></a>
 

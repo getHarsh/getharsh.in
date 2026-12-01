@@ -12,7 +12,7 @@ Author: Harsh Joshi
 
 2010\. Failure first got to me. I was in class eleven.
 
-Failure presents a choice, although the choice depends on the circumstances. I can stay where I am, trying to escape the failure, or find another path towards what I wanted. Perhaps the encounter makes me see the situation clearly for the first time. I had seen a fair amount of failure in the years that followed. What hurt most was often the greed to have success without any of it.
+Failure brings a choice. You can stay where you are, trying to escape it, or find another path towards what you wanted. Perhaps it makes you see the situation clearly for the first time. Frankly, it depends a lot on context. I had seen a fair amount of failure in the years that followed. What hurt most was often the greed to have success without any of it.
 
 That becomes more relevant as the thing I want to create becomes larger. But the decade was not merely an account of successes and failures. It was memories, experiences, people and ideas. It was life.
 
@@ -50,7 +50,7 @@ One thought kept returning in a more lyrical form:
 
 An artist pours something of themselves into the work. If only God can create, as the saying goes, what does it mean that people create every day? Did God create a soulmate to show us the science, or did we create science to see the art? Perhaps God poured a soul into science. Perhaps God is an art.
 
-I put it under a little declaration: **\#MusicIsJustMyMantra**. The inquiry now has other forms in [thinking across images, sound and sequence](https://getharsh.in/collections/meaning-models-and-creative-practice/thinking-in-more-than-one-medium/). The earlier words still carry something of the person asking the question before those later forms existed.
+I put it under a little declaration: **\#MusicIsJustMyMantra**. The inquiry now has other forms in [thinking across images, sound and sequence](https://getharsh.in/collections/meaning-models-and-creative-practice/thinking-in-more-than-one-medium/).
 
 <a id="what-will-we-create"></a>
 
@@ -60,4 +60,4 @@ That was what made the next decade interesting to me. Not merely what would happ
 
 I hoped Bueller would stay beside us for as long as we needed the reminder. Stop. Look around. There may be a life happening somewhere outside the plan.
 
-There was no other way but to be okay. The question was how soon I wanted to begin. ¯\_(ツ)\_/¯
+Remember, there is no other way but to be okay. The real question is how soon you really want it. ¯\_(ツ)\_/¯

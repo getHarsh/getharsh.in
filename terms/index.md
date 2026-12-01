@@ -6,7 +6,7 @@ Title: Terms of use
 
 # Terms of use
 
-Harsh Joshi publishes getHarsh as his personal writing and professional presence. RawThoughts Enterprises Private Limited operates the website and processes website data on his instructions. These terms concern your use of getharsh.in and every subdomain of it.
+[Harsh Joshi](https://getharsh.in/) publishes getHarsh as his personal writing and professional presence. [RawThoughts Enterprises Private Limited](https://rawthoughts.in/) (on RawThoughts) operates the website and is responsible for its use of personal data. These terms concern your use of getharsh.in and every subdomain of it.
 
 <a id="reading-and-reusing-material"></a>
 
@@ -42,13 +42,21 @@ External websites and services have their own terms. A reference is not an assur
 
 The publication is provided as information. We do not promise uninterrupted access or that every example will suit a particular purpose. To the extent permitted by applicable law, we make no warranty of fitness for your use and are not responsible for loss arising from reliance on the material or interruption of access. Nothing here excludes a responsibility or remedy that the law does not allow us to exclude.
 
+This site uses a small browser cache to make repeat and offline reading more reliable. The [offline reading section of the privacy notice](https://getharsh.in/privacy/#offline-reading) explains what the browser saves, when it checks for an update and how to clear the saved copies.
+
 <a id="privacy-and-contact"></a>
 
 ## Privacy and contact
 
-The privacy notice explains the information handled by this publication's website and reading tools. A new use requiring consent will ask for it; continued reading is not agreement to that use.
+The [privacy notice](https://getharsh.in/privacy/) explains the information handled by this publication's website and reading tools. A new use requiring consent will ask for it; continued reading is not agreement to that use.
 
 For a correction, permission request or concern about these terms, write to <info@getharsh.in>. Please identify the page and the issue so we can respond.
+
+<a id="changes-to-these-terms"></a>
+
+## Changes to these terms
+
+Harsh Joshi may update these terms from time to time.
 
 <a id="governing-law"></a>
 

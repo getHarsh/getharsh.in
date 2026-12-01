@@ -24,7 +24,7 @@ I have worked as a builder, a team leader and an adviser. Each position changes 
 
 Advice can become unhelpful by being correct at the wrong scale. A proposal may assume specialist staff the organisation does not have, a budget it cannot sustain or a maintenance obligation nobody has accepted. It is not enough that the design would work under those conditions. The conditions have to become part of the conversation.
 
-For the appointment team, a sophisticated real-time scheduler might be appropriate later. A first intervention could instead make the confirmation rule intelligible, reduce the unsupported promise and expose a small set of exceptional cases to a person. That choice does not celebrate permanent manual work. It gives the team a tractable way to discover what deserves automation and what depends on a judgment it has not yet made explicit.
+For the appointment team, a sophisticated real-time scheduler might be appropriate later. A first intervention could instead make the confirmation rule intelligible, reduce the unsupported promise and expose a small set of exceptional cases to a person. That choice uses manual work to learn: it gives the team a tractable way to discover what deserves automation and what depends on a judgment it has not yet made explicit.
 
 In this example, the person covering booking requests checks both the available slot and the person or resource needed for it. Until those are assigned, the reply says, “We have your request; the appointment is not confirmed yet.” Confirmation records what has been reserved and gives the visitor the agreed details. The next shift sees requests still awaiting a decision alongside confirmed appointments, rather than an undifferentiated list of messages marked read. The wording, responsibility and handoff can be tried together before any new scheduler is built.
 
@@ -48,7 +48,7 @@ This also changes the review's tone. “Your system is wrong” collapses the ex
 
 ## After the conversation
 
-An advisory contribution might be accepted and never implemented. A useful recommendation might become unnecessary because the organisation changes direction. A rejected suggestion might still reveal a constraint that helps the team choose another path. None of these possibilities makes advice inconsequential, but they make its consequence more particular than the success of the whole company or product.
+An advisory contribution might be accepted and never implemented. A useful recommendation might become unnecessary because the organisation changes direction. A rejected suggestion might still reveal a constraint that helps the team choose another path. In each of these cases the advice has a consequence. It is narrower than the success of the whole company or product.
 
 The distinction matters for learning as well as credit. If the appointment change is made and the complaints remain, the right response is to investigate the result, not preserve the recommendation's elegance. Maybe the message was only one part of the problem. Maybe capacity is scarce in a way the booking model still conceals. The intervention has earned another question, and possibly a different scale of work.
 

@@ -8,13 +8,13 @@ Author: Harsh Joshi
 
 # Gravity was still acting on the magnet
 
-*This reflection began in August 2024, looking back at my first decade of work. Its sense of standing at a turning point belongs to that moment.*
+*I wrote this in August 2024, looking back at my first decade of work. Its sense of standing at a turning point belongs to that moment.*
 
 I have been lucky in the people I have worked with. Academia, research, startups and communities put me beside minds that made me want to understand more. Who I would be working with often mattered more to me than what the work paid. That choice changed what I got to learn.
 
 The work itself was rarely confined to the title. Cleaning the office floor, making PCBs, writing firmware, building a model, finding a vendor, supporting the customer, making a sale, raising money and helping a team grow could all belong to the same undertaking. A company starting from nothing does not politely wait for the correct department to exist.
 
-I tried my hands at a great deal of it. As I thought you should. The first ten years seemed like a chance to discover what I was good at and what I was spectacularly capable of being bad at. Boy, did I use the opportunity.
+I tried my hands at a great deal of it. As you should. The first ten years seemed like a chance to discover what I was good at and what I was spectacularly capable of being bad at. Boy, did I use the opportunity.
 
 <a id="an-extensive-period-of-regression-testing"></a>
 
@@ -30,7 +30,7 @@ None of this fitted neatly around a career plan. It was the life in which the wo
 
 ## Bread on the table, questions on the way
 
-While I was discovering myself, I also had to put bread on the table. I joined [Smart Joules](https://smartjoules.co.in/) as a founding engineer, moved into product development and support, worked as a product manager at [Zenoti](https://www.zenoti.com/), and took part in ventures as an adviser, cofounder and consultant. The [career journey](https://getharsh.in/collections/building-products-and-teams/a-career-through-problems/) follows those different responsibilities in their own settings.
+While I was discovering myself, I also had to put bread on the table. I joined [Smart Joules](https://smartjoules.co.in/) as one of its founding engineers, moved into product development and support, worked as a product manager at [Zenoti](https://www.zenoti.com/), and took part in ventures as an adviser, cofounder and consultant. The [career journey](https://getharsh.in/collections/building-products-and-teams/a-career-through-problems/) follows those different responsibilities in their own settings.
 
 Across them, artificial intelligence kept appearing. I had the good fortune to watch the distance between image-recognition work and language-model applications become part of ordinary product conversations. Being a nineties kid had already given me one version of that sensation: dial-up modems and floppy disks giving way to streaming on a phone. Suddenly the thing that had required effort and patience became something you expected to be there.
 

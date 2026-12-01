@@ -6,7 +6,7 @@ An answer can become familiar long before it becomes understood. I noticed that 
 
 Study gives curiosity something to meet: a passage, a definition, a different interpretation, a result that resists the explanation. Practical work does the same in another setting. A learner might understand the pieces of a dashboard and discover, only when someone uses it, that the important decision is still difficult to make. Another person's question can bring the missing part into view.
 
-That is why the educational ambition and the work of mentoring belong together for me. An institution can sustain an inquiry longer than one person's enthusiasm. A mentor can help someone continue through the confusion that an initial explanation leaves behind. Both need patience, criticism and a setting in which asking a better question counts as progress.
+That is why, for me, the ambition to build a school and the work of mentoring belong together. An institution can sustain an inquiry longer than one person's enthusiasm. A mentor can help someone continue through the confusion that an initial explanation leaves behind. Both need patience, criticism and a setting in which asking a better question counts as progress.
 
 The same need for a useful starting point appears in [technical writing](https://getharsh.in/blog/research-becomes-a-reading-path/). The reader needs a way into the problem, the contributor needs enough context to develop it, and neither is well served by an explanation that only its original author can use.
 

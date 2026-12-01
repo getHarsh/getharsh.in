@@ -24,7 +24,7 @@ That kind of shared context takes time. It includes explaining why something mat
 
 I think of the leader as the guardian of that vision, rather than its owner. The people doing the work give it life. Making the objectives clear is necessary management; leadership also asks whether the arrangements we built yesterday can carry today's problems, leaving the team room to build for tomorrow. If everyone is permanently fighting the present emergency, another ambitious roadmap has not given them a future.
 
-Trust makes that possible. I have described leadership as an act of love, which may sound out of place beside a roadmap. But people are giving their time and hope to the work. A policy cannot substitute for the trust between them. Build it through honest conversations, with your guard down; if there is none, be willing to walk away. Empathy includes recognising that everyone brings experiences and boundaries of their own. It takes practice, and getting it wrong sometimes is a reason to keep learning, not to pretend the personal part can be removed.
+Trust makes that possible. I have described leadership as an act of love, which may sound out of place beside a roadmap. But people are giving their time and hope to the work. A policy cannot substitute for the trust between them. Build it through honest conversations, with your guard down; if there is none, be willing to walk away. Empathy includes recognising that everyone brings experiences and boundaries of their own. It takes years to perfect for some, so don't be too hard on yourself if you get it wrong here and there; as long as you are honest and keep improving, everything else is fluff.
 
 <a id="somebody-still-has-to-decide"></a>
 
@@ -34,7 +34,7 @@ There is always another projection we could prepare, another framework we could 
 
 Confidence that hides uncertainty borrows trust from the people who will bear the result. Endless hesitation asks those same people to carry the absence of a decision. The commitment needs to fit what the situation warrants now, with a way to learn quickly enough for the next decision to be better. Neither confidence nor hesitation removes that responsibility.
 
-Agreement about a direction also differs from giving everyone the decision they wanted. A difficult choice can leave real disagreement. Buy-in means people understand why the choice was made, have had a chance to surface what it misses and can see how their work contributes from here. Seeking that commitment asks more of a leader than demanding consensus. It takes some [distance from the plan](https://getharsh.in/blog/holding-an-idea-without-becoming-it/) to hear an objection without treating it as disloyalty.
+Okay, I don't like consensus. Wait, hear me out: consensus is often confused with giving everyone the decision they wanted. A difficult choice can leave real disagreement. Buy-in means people understand why the choice was made, have had a chance to surface what it misses and can see how their work contributes from here. Seeking that commitment asks more of a leader than demanding consensus. It takes some [distance from the plan](https://getharsh.in/blog/holding-an-idea-without-becoming-it/) to hear an objection without treating it as disloyalty.
 
 <a id="when-the-result-is-embarrassing"></a>
 
@@ -58,9 +58,11 @@ Delegation becomes real when the person can carry the decision and understand wh
 
 ## There are people outside the mission, too
 
+I remember a scene in *The Vampire Diaries* where a teacher tells Elena's aunt how easily children grow up, then hits her with reality: “Wrong\! Being a parent is hard.” I recognise something of leadership in that moment. Step in too readily and I can make things worse. Get too involved and the boundaries blur. Stay out for too long and I can lose touch with what the team is carrying.
+
 Leadership can involve difficult choices, personal sacrifices and work that will not fit a tidy routine. Family, support and the ability to ask for help belong in that picture; they are part of what lets someone carry the responsibility. That does not make exhaustion a measure of devotion. People have lives outside the mission, including the leader, and heroic availability can hide weak planning or inadequate capacity.
 
-I have also worried about the difference between stopping work and recovering from it. For an entrepreneur, time away can leave the same demands running in the background. The question is whether that time actually restores the person who has to return, not merely whether the calendar calls it a break. I have no universal routine to offer; the distinction I want to keep visible is between being off the clock and being recharged.
+I have also worried about the difference between stopping work and recovering from it. For an entrepreneur, time away can leave the same demands running in the background. The question is whether that time actually restores the person who has to return, not merely whether the calendar calls it a break. What matters is the difference between being off the clock and being recharged.
 
 Some commitments demand more than a comfortable routine; continuing others in the same way destroys the people making the work possible. I cannot settle that boundary for every situation. I want to know whether the sacrifice serves a purpose people understand, whether it is shared honestly and whether there is a path beyond the emergency. The leader may need support rather than another occasion to appear strong, and the people providing it bear consequences of their own.
 
@@ -68,7 +70,7 @@ Some commitments demand more than a comfortable routine; continuing others in th
 
 ## After the title
 
-Across employment, consulting and ventures, my formal role has changed. The recurring difficulty has been connecting a direction to the system, the team and the people affected by it. Leadership does not guarantee that an organisation survives, and a failed organisation does not make every contribution within it meaningless. The way people and work were treated determines what can still be learned and carried forward. A title can end while its consequences, relationships and example continue.
+Across employment, consulting and ventures, my formal role has changed. The recurring difficulty has been connecting a direction to the system, the team and the people affected by it. An organisation can fail under good leadership, and the contributions within it can keep their meaning. The way people and work were treated determines what can still be learned and carried forward. A title can end while its consequences, relationships and example continue.
 
 All of this can sound like the ramblings of a troubled mind. It is also why asking for help matters. Friends and family care for us when we are all out of love to give ourselves; they should not have to carry the consequences in silence.
 

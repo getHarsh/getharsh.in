@@ -24,7 +24,7 @@ Mahashivratri and Gurupurnima were the festivals I felt closest to. On Mahashivr
 
 Now, what does any of that have to do with a mirror? Mere ramblings of a madman, or an underlying symmetry? Of course I had a reason for going there.
 
-A true teacher, in the ideal I was reaching for, is an unbiased observer who gives you methods for discarding the notions that hold you down. The teacher does not simply put a more impressive set of notions in their place. They help you see the choices that your account of yourself and society had made invisible. Like a mirror, they show you something you have to encounter for yourself.
+A true teacher is an unbiased observer who gives you methods for discarding the notions that hold you down and shows you reality for what it is. The teacher does not simply put a more impressive set of notions in their place. They help you see the choices that your account of yourself and society had made invisible. Like a mirror, they show you something you have to encounter for yourself.
 
 The teacher can help reveal the path. Walking it remains your own doing. That was the meaning I found in Shiva's bhakti: a relationship that could liberate the seeker into discovery, while leaving the work of living with the seeker.
 
@@ -32,7 +32,7 @@ The teacher can help reveal the path. Walking it remains your own doing. That wa
 
 ## Methods in the middle of the chaos
 
-Amid the chaos, I found myself reaching for methods rather than a rule for every possible situation. You follow a practice. Distractions and hurdles arrive. Your picture of reality changes as you make your way through it. Faith can keep you moving when the path is no longer as obvious as it looked from the beginning.
+Amid the chaos, there are no rules. Only methods, and you follow them. Distractions and hurdles arrive. Your picture of reality changes as you make your way through it. Faith can keep you moving when the path is no longer as obvious as it looked from the beginning.
 
 The mirror remains beside you. What it shows may be uncomfortable. There is no guarantee that the person you meet in it resembles the person you have been explaining to everyone else. The choice to respond to that encounter is yours. In this image, the methods do not change to flatter the person I would prefer to see. I am the one being asked to change.
 
@@ -42,9 +42,9 @@ That is a demanding image of teaching. It asks for more than passing on an answe
 
 ## The difficulty of being the mirror
 
-In ordinary life, I am hardly an unbiased observer. I have more biases than I can count and much to learn. Calling the teacher a mirror does not suddenly make me one. It makes the distance between the ideal and my own practice harder to overlook.
+In ordinary life, I am hardly an unbiased observer. I have more biases than I can count and much to learn. It is only human: evolution has wired us for survival. But exuberance is not the same as survival. Calling the teacher a mirror makes the distance between the ideal and my own practice harder to overlook.
 
-What I kept finding in the teachings of Shiva was an image of balance: an unbiased consciousness pervading existence. I found it almost poetic. Survival and exuberance are different ambitions. The habits that get us through a day may not be the habits that let us encounter it fully.
+What I kept finding in the teachings of Shiva was an image of balance: an unbiased consciousness pervading existence. I found it almost poetic.
 
 I did not know what God was, or whether God existed at all. I was still discovering things with every wakeful moment. Yet the idea of a supreme consciousness that could remain balanced and unbiased gave me something to contemplate. Seen through that ideal, the austerity associated with Shiva's path began to make sense to me. The simplest statement could contain an extraordinarily difficult way of living.
 

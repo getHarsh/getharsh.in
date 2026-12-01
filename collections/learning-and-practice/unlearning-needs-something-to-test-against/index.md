@@ -12,7 +12,7 @@ It all started with “time”.
 
 I could learn the engineering language for measuring a passage of time without feeling that I had answered what time was. The distinction sounds abstract until it unsettles a familiar explanation: a clock tells us something important, but naming the instrument does not finish the question.
 
-That curiosity led me through technical study, philosophy and traditions I had grown up around. It also made me suspicious of a particular kind of education: the kind that gives us answers so efficiently that we stop noticing which questions those answers leave open.
+Children ask awkward questions without knowing which ones are welcome. As I graduated, I began to notice how readily my peers took familiar answers for granted. The institutions we had come through had helped shape that habit. My question about time led me through engineering, philosophy and traditions I had grown up around. It also made me wonder what an education could do to keep that early curiosity alive.
 
 <a id="reading-what-i-was-told-not-to-read"></a>
 
@@ -48,7 +48,7 @@ I am interested in learning that makes the learner more capable of noticing: wha
 
 ## The school I was imagining
 
-The question led me to imagine an institution: a place where curiosity could develop through examining one's conditioning, meeting unfamiliar ideas and building something from the encounter. Individual advice can encourage inquiry, but the setting has to make it possible. The institution would need to support a learner through both the inherited answer and the uncertainty that opens when they question it.
+I thought of gurukuls and temples as places to unlearn and to share what people had found in their search for truth. I wanted a school to make room for the same kind of inquiry. It would give people a chance to examine what they had been taught, meet unfamiliar ideas and build something from the encounter. They would need support when an inherited answer came apart and they had to decide where to look next.
 
 That is a much longer project than improving a course outline. A school carries incentives, selection, authority, habits of discussion and an account of what counts as success. It can praise curiosity while punishing the questions that disrupt its own image.
 

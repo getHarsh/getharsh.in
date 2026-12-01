@@ -6,7 +6,7 @@ Title: The projects I pursue
 
 ## [RawThoughts](https://rawthoughts.in/) (on RawThoughts)
 
-RawThoughts is where I try ideas in software and write down what the work taught me. Pale and Gazette grew there. It is also RTEPL’s engineering and consulting practice. Causality and Post-AGI Economics follow related questions about intelligence and the economy.
+RawThoughts is where I try ideas in software and write down what the work taught me. Pale and Gazette grew there. It is also the engineering and consulting practice of RawThoughts Enterprises Private Limited (RTEPL). Causality and Post-AGI Economics follow related questions about intelligence and the economy.
 
 <a id="causality"></a>
 
@@ -66,4 +66,4 @@ They share one question: how a person, a model, an organisation or a society wit
 
 **Where should I start?**
 
-RawThoughts follows useful engineering and collaboration, and its [products](https://rawthoughts.in/products/) (on RawThoughts) are the place to see that work as one system. Causality takes the formal questions, Post-AGI Economics follows economic consequences, and Sleepwalker opens into a graphic novel and the inquiry and creative work behind it. DAO Studio brings together coordinated response, inspectable AI applications and reusable capability. Product and implementation enquiries go through [RawThoughts’ services](https://rawthoughts.in/services/) (on RawThoughts).
+Start from what you came for. For useful engineering and collaboration, go to RawThoughts, where the [products](https://rawthoughts.in/products/) (on RawThoughts) show that work as one system. For the formal questions, Causality; for the economic consequences, Post-AGI Economics; for a graphic novel and the inquiry and creative work behind it, Sleepwalker; for coordinated response, inspectable AI applications and reusable capability, DAO Studio. Product and implementation enquiries go through [RawThoughts’ services](https://rawthoughts.in/services/) (on RawThoughts).

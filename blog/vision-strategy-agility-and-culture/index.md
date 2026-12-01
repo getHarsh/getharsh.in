@@ -10,7 +10,7 @@ Author: Harsh Joshi
 
 “Agile is broken.” “Culture eats strategy for breakfast.” “Vision matters.” We hear the phrases so often that they begin to resemble explanations. But what do they help us change on Monday morning?
 
-I do not think agility is broken. I think it is frequently misunderstood. Vision, strategy, agility and culture have different work to do, and the useful question is how they meet inside a team trying to deliver something.
+Agile is not broken, just misunderstood. Vision, strategy, agility and culture have different work to do, and the useful question is how they meet inside a team trying to deliver something.
 
 <a id="a-vision-needs-the-surrounding-detail"></a>
 
@@ -22,7 +22,7 @@ Strategy is the work of making choices around the ambition. Inspirational quotat
 
 The real world will introduce variables the plan did not account for. The larger the undertaking and the longer the timeline, the more room there is for that to happen. A roadmap is drawn while the target and our understanding of it are still moving.
 
-Leadership has to give people something stable enough to work towards without pretending that the surroundings have become static. The tools and the explanation matter. Repeating the vision more emphatically is not a method for absorbing a changed assumption.
+Making the target stable enough to work towards is an art the leader is accountable for. The tools and the explanation matter. Repeating the vision more emphatically is not a method for absorbing a changed assumption.
 
 <a id="defining-the-problem-takes-time-too"></a>
 
@@ -34,7 +34,7 @@ Developers can estimate the time required to design a solution while overlooking
 
 My rule of thumb is simple: do not make a promise at the first encounter with a problem. Ask enough to understand what the promise would include. As details emerge, the account becomes more granular. Defining and solving the problem proceed back and forth.
 
-That is where agility matters. It gives us a way to learn without treating every discovery as somebody's failure to obey the original plan. The [cone of uncertainty](https://www.agilenutshell.com/cone_of_uncertainty/) is one picture of this changing relationship between knowledge and estimation. It is useful as a reminder to examine uncertainty, not as a guarantee that uncertainty will shrink on schedule.
+That is where agility matters. It gives us a way to learn without treating every discovery as somebody's failure to obey the original plan. The [cone of uncertainty](https://www.agilenutshell.com/cone_of_uncertainty/) is one picture of this changing relationship between knowledge and estimation. It is a reminder to examine uncertainty as the work proceeds, not a guarantee that uncertainty will shrink on schedule.
 
 <a id="a-plan-with-room-to-move"></a>
 
@@ -54,7 +54,7 @@ Processes help make work consistent. They can also become mechanical. A team can
 
 Culture carries some of that work. It gives people expectations about what happens when they raise a concern, revise an estimate or discover that another part of the team already solved their problem. A framework can name the behaviour; the everyday response teaches whether it is safe and useful to do it.
 
-When the stakes are high, people-operations expertise can help a team design its own working arrangements. The point is not to impose a second strategy in the name of culture. It is to help the team develop the practices through which the strategy can become ordinary work.
+When the stakes are high, people-operations expertise can help a team design its own working arrangements, the practices through which the strategy becomes ordinary work.
 
 In that sense, strategy is homework I do to help the right culture become possible. The design of the work and the life of the team keep affecting one another.
 

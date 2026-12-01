@@ -32,7 +32,7 @@ Search brings a reader to a question. The writing should leave them with a bette
 
 ## Different readers can meet the same mechanism
 
-A technical subject does not require a choice between an opaque engineering manual and an executive story with the mechanism removed. The same piece can begin with a consequence that matters, develop the mechanism producing it, and show what follows for a decision. The transitions need to be real. Appending a business paragraph to a technical explanation does not automatically connect them.
+A technical subject does not require a choice between an opaque engineering manual and an executive story with the mechanism removed. The same piece can begin with a consequence that matters, develop the mechanism producing it, and show what follows for a decision. The transitions need to be real. A business paragraph appended to a technical explanation does not automatically connect them.
 
 For example, a discussion of serving memory becomes commercially interesting when it explains how memory constrains concurrent work. A discussion of waiting becomes operationally interesting when it identifies the point at which the whole allocation is usable. A discussion of cost becomes technically useful when it states what workload and output the money buys. The reader does not have to inspect every implementation detail to understand the consequence, but the reasoning must be available to someone who does.
 
@@ -69,7 +69,7 @@ The brief is therefore a meeting place, not a frozen script. Its purpose is to l
 
 The most polished paragraph can be the least trustworthy part of an article. It may contain a number borrowed from a different population, a comparison with mismatched units or an impressive example whose underlying source cannot be found. Reviewing only the bibliography misses these transformations. The question is what the source supports at the point where the article uses it.
 
-In the hypothetical infrastructure programme, a cheaper rate does not mean a cheaper completed workload. A faster local operation does not mean a faster service. A proposed feature does not become a customer result because it has acquired a convincing narrative. An editor can make the writing more useful by making each claim smaller or more particular. The reader can then use the explanation without inheriting the publisher's wishful thinking.
+In the hypothetical infrastructure comparison above, a cheaper rate does not mean a cheaper completed workload. A faster local operation does not mean a faster service. A proposed feature does not become a customer result because it has acquired a convincing narrative. An editor can make the writing more useful by making each claim smaller or more particular. The reader can then use the explanation without inheriting the publisher's wishful thinking.
 
 Review also asks what the reader can now do. Perhaps the article gives them a question to take into a purchasing conversation, a way to interpret a measurement or an experiment they can adapt. A download or a long reading session can suggest interest, but the useful contribution is more specific than either. A programme learns when readers bring back a confusion, a counterexample or a new problem that its current explanations cannot carry.
 
@@ -77,7 +77,7 @@ Review also asks what the reader can now do. Perhaps the article gives them a qu
 
 ## The programme acquires a shape
 
-There is no need for every article to repeat the whole argument. Once the pieces have distinct work, their connections become more natural. A broad economic question can lead into a calculation; a calculation can expose a technical constraint; the constraint can lead to an operational comparison. Some readers will take that path. Others will arrive at the calculation directly and leave with what they needed. The programme should accommodate both without pretending that every visitor is taking one prescribed journey.
+There is no need for every article to repeat the whole argument. Once the pieces have distinct work, their connections become more natural. A broad economic question can lead into a calculation; a calculation can expose a technical constraint; the constraint can lead to an operational comparison. Some readers will take that path. Others will arrive at the calculation directly and leave with what they needed. The programme should accommodate both kinds of visitor.
 
 The writing can support a commercial conversation by making it more informed. That is a different ambition from pushing every piece toward the same offer. Sometimes a reader learns that the product is suitable; sometimes they discover a limitation that should change the purchase. Trust grows in that encounter with reality, not in the absence of inconvenient information.
 

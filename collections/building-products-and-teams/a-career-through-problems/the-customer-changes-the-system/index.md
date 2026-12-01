@@ -28,7 +28,7 @@ From December 2020 to July 2022, I worked with the Sachait team, first as an adv
 
 Here, making the detector better was only one part of the product. A person needed enough context to judge an event, another person might need to continue from that judgment, and the situation could change while the system was passing it along. The result was experienced as a service, not as the output of an isolated model. Interface, evidence and handoff decisions shaped what the model's result could become.
 
-The work covered more than 7,500 emergency scenarios and a model with more than 7,500 parameters; those are separate counts. The reported results included 85% fewer false positives and pilot response in under five minutes. The service reached ₹4 lakh in monthly recurring revenue with 90% retention. A detector’s improvement and a service’s continued use were different kinds of evidence, and both mattered to whether the work could continue.
+We modelled more than 7,500 emergency scenarios, and the model had more than 7,500 parameters. The reported results included 85% fewer false positives and pilot response in under five minutes. A better detector and a service people kept using told us different things, and both mattered to whether the work could continue.
 
 That setting gave a different meaning to simplicity. Fewer steps can help somebody act under stress, but omitting a necessary distinction can make the next decision harder. An operator needs to distinguish an event they have reviewed from one whose evidence they could not obtain. The people coordinating a response need to know what remains unresolved, not only that a notification was sent. I exited through a patent acquisition, with safe returns for investors and cofounders, and the work continued as [YOJN Care](https://daostudio.in/yojn-care/) (on DAO Studio) at DAO Studio. The acquired IP concerned a patent application; the transaction is not a claim that a patent had been granted.
 
@@ -36,7 +36,7 @@ That setting gave a different meaning to simplicity. Fewer steps can help somebo
 
 ## Where the useful product ends
 
-The connection between these experiences is not that the systems were alike. It is that the useful product extended beyond the component or screen I was initially looking at. Onboarding included migration and provider dependencies. Emergency response included evidence, people and continuity. A better interface had to change the burden of the work, rather than merely hide it.
+What connects these experiences is that the useful product extended beyond the component or screen I was initially looking at. Onboarding included migration and provider dependencies. Emergency response included evidence, people and continuity. A better interface had to change the burden of the work, rather than merely hide it.
 
 Building ventures added another set of questions. Who would adopt the system, who would support it and what could sustain the service once an enthusiastic first demonstration was over? A set of proposals from 2022 explored how consulting, education and other programmes might reinforce one another. Not all those arrangements endured. [The gap between a useful problem and a sustainable vehicle](https://getharsh.in/collections/building-products-and-teams/what-remains-when-an-experiment-ends/) became a question I had to take seriously.
 

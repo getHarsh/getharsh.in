@@ -12,15 +12,15 @@ Author: Harsh Joshi
 
 In hindsight, there is no other way but to be okay. Some experiences define you; some refine you. All of them teach you something, even when you would rather have received the lesson in another form.
 
-I kept returning to the idea of choosing love over hatred. It led me towards forgiveness, and towards a question I had not dealt with as patiently as I imagined: what about forgiving myself before trying to forgive what had wronged me?
+I kept returning to Nada Surf's *Always Love* and the idea of choosing love over hatred. It led me towards forgiveness, and towards a question I had not dealt with as patiently as I imagined: what about forgiving myself before trying to forgive what had wronged me?
 
-I had only skimmed the *Heart Sutra*. I was reaching for a connection, not claiming to have understood the text. There was still a book to read, a life to examine and a considerable distance between recognising an appealing sentence and knowing what to do with it.
+Maybe choosing love is what the Buddha was talking about with the whole forgiveness thing; perhaps it is what the *Heart Sutra* is about. I had only skimmed it. There was still a book to read, a life to examine and a considerable distance between recognising an appealing sentence and knowing what to do with it.
 
 <a id="when-the-remedy-becomes-another-injury"></a>
 
 ## When the remedy becomes another injury
 
-How far can I go to fix something that seems broken? Until the remedy becomes worse than the disease? Until the broken thing consumes the person trying to repair it?
+How far can I go to fix something that seems broken? Until the remedy is worse than the disease, as Morbius has it? Until the broken thing consumes the person trying to repair it?
 
 Straightforward questions, slippery ground. Before deciding how far to go, I had to ask why I felt compelled to fix it. Why this attachment? Why this insistence on deciding that something was broken, and that I was the person who needed to make it whole?
 
@@ -46,7 +46,7 @@ People remember how an encounter felt as well as what was said. Another explanat
 
 ## The choices inside the grand explanation
 
-Why bring trouble upon ourselves when life is already complicated? Why press the self-destruct button? A television monologue can make the question funny, or at least recognisable: we keep doing the thing that hurts, then celebrate the relief when it stops.
+Why bring trouble upon ourselves when life is already complicated? Why press the self-destruct button? Meredith Grey makes the question funny in *Grey's Anatomy*, with the old line about hitting yourself with a hammer because it feels so good when you stop.
 
 The image I kept from *The Matrix* was Morpheus showing Neo a path he could not walk for him. Yes, another reference. But it got at something I needed: somebody could offer an insight, and I could still have to choose what to do with it.
 
@@ -60,7 +60,7 @@ Those easily overlooked choices mattered to the pursuit of happiness more than t
 
 I was grateful for the friends and family who had stayed beside me. I had not thought very hard about friendship before. I assumed it was mostly a matter of choice. Looking back, it felt more like something we had discovered over time: neither person could simply appoint the other to the role and make it true.
 
-Living away from our families, I had not noticed exactly when friends became family. I was lucky. And, as a sitcom mother would remind us, families are embarrassing. If they never embarrass you, have they really completed the qualification?
+Living away from our families, I had not noticed exactly when friends became family. I was lucky. And, as Mrs Forman puts it, all families are embarrassing. If they never embarrass you, have they really completed the qualification?
 
 At that moment in 2020, I was taking time off to work out the next part of my journey. A new place, the same family and extraordinary friends. The books, at least, were in abundant supply.
 
