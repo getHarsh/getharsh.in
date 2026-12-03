@@ -46,9 +46,7 @@ Today I bring that practice to consulting at [RawThoughts](https://rawthoughts.i
 
 Art, music and cultural reading belong to the serious work. An image can make a relation visible; a sequence can change what it means; a tradition can resist the interpretation I arrived with. My graphic novel [Sleepwalker](https://sleepwalker.in/) (on Sleepwalker) gives those encounters a world to develop in. [Working through different forms](https://getharsh.in/collections/meaning-models-and-creative-practice/thinking-in-more-than-one-medium/) lets another kind of question appear. There are questions for which a working system is the right response, and others that need a proof, a conversation or an image. I would rather find the right form than make every curiosity serve a professional label.
 
-If you’d like to talk about the work, [write to me](mailto:hi@getharsh.in). For a longer conversation in another form, I have spoken on [The Naked Product](https://www.youtube.com/watch?v=83pznk_YJ5U) and [Strategy of Finance](https://www.youtube.com/watch?v=I_sMwRp1Vtw).
-
-You can [request my résumé](mailto:hi@getharsh.in?subject=R%C3%A9sum%C3%A9%20request).
+If you’d like to talk about the work, [write to me](mailto:hi@getharsh.in). For a longer conversation in another form, I have spoken on [The Naked Product](https://www.youtube.com/watch?v=83pznk_YJ5U) and [Strategy of Finance](https://www.youtube.com/watch?v=I_sMwRp1Vtw). You can [request my résumé](mailto:hi@getharsh.in?subject=R%C3%A9sum%C3%A9%20request).
 
 I share writing on engineering and research through the RawThoughts newsletter.
 
